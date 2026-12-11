@@ -1,0 +1,25 @@
+{
+  "data": {
+    "Media": {
+      "id": 140842,
+      "title": {
+        "romaji": "Chiikawa",
+        "native": "ちいかわ",
+        "english": "Chiikawa"
+      },
+      "popularity": 13302,
+      "averageScore": 85,
+      "episodes": null,
+      "status": "RELEASING",
+      "startDate": {
+        "year": 2022,
+        "month": 4,
+        "day": 4
+      },
+      "nextAiringEpisode": null,
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx140842-T0geOCa3zS0A.jpg"
+      }
+    }
+  }
+}

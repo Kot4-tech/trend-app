@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>Neokyo Trend - ちいかわ</title>
+<style>
+  body { font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; background: #f4f6f8; margin: 0; padding: 24px; color: #1a1a1a; }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  .card { background: #fff; border-radius: 12px; padding: 20px 24px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .head { display: flex; gap: 20px; align-items: center; }
+  .head img { width: 120px; border-radius: 8px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .sub { color: #666; font-size: 14px; }
+  .badge { display: inline-block; background: #00c853; color: #fff; border-radius: 999px; padding: 2px 10px; font-size: 12px; margin-top: 8px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 16px; }
+  .stat { background: #f4f6f8; border-radius: 8px; padding: 12px; text-align: center; }
+  .stat .v { font-size: 22px; font-weight: bold; }
+  .stat .k { font-size: 12px; color: #666; }
+  h2 { font-size: 17px; margin: 0 0 10px; border-left: 4px solid #00c853; padding-left: 8px; }
+  .graph { width: 100%; border-radius: 8px; }
+  .note { font-size: 13px; color: #555; line-height: 1.6; }
+  .timeline { list-style: none; padding: 0; margin: 0; }
+  .timeline li { padding: 8px 0 8px 16px; border-left: 2px solid #00c853; position: relative; font-size: 14px; }
+  .timeline li::before { content: ""; width: 8px; height: 8px; background: #00c853; border-radius: 50%; position: absolute; left: -5px; top: 14px; }
+  .timeline .date { font-weight: bold; margin-right: 8px; }
+  .ebay-total { font-size: 28px; font-weight: bold; }
+  footer { font-size: 12px; color: #888; line-height: 1.7; padding: 4px 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="card">
+    <div class="head">
+      <img id="cover" src="" alt="cover">
+      <div>
+        <h1 id="title">読み込み中…</h1>
+        <div class="sub" id="subtitle"></div>
+        <span class="badge" id="status"></span>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="v" id="pop">-</div><div class="k">人気度 (AniList)</div></div>
+      <div class="stat"><div class="v" id="score">-</div><div class="k">平均スコア</div></div>
+      <div class="stat"><div class="v" id="start">-</div><div class="k">放送開始</div></div>
+      <div class="stat"><div class="v" id="next">-</div><div class="k">次回放送</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>検索関心の推移（Google Trends / US・GB・DE）</h2>
+    <img class="graph" src="data/trends_chiikawa.png" alt="Trends graph">
+    <p class="note">2026年7月中旬から3か国とも急上昇し、9〜10月にピーク。その後も高水準を維持しており、一過性のスパイクではなく定着したトレンドと読める。値は各国ごとに0〜100へ正規化された相対指数で、国同士の水準比較はできない（タイミングの比較は可能）。</p>
+  </div>
+
+  <div class="card">
+    <h2>市場反応（eBay 出品数）</h2>
+    <div class="ebay-total" id="ebay-total">-</div>
+    <p class="note">Sandbox環境のテストデータのため実数ではない。本番（Production）接続後に、検索「chiikawa」の出品数と価格中央値を毎日記録し、Trendsの伸びと重ねて需要の裏付けに使う。</p>
+  </div>
+
+  <div class="card">
+    <h2>要因タイムライン</h2>
+    <ul class="timeline">
+      <li><span class="date">2022-04-04</span>アニメ放送開始（AniList）</li>
+      <li><span class="date">2026-07〜</span>海外検索関心が急上昇（Google Trends）。要因は未特定 — 放送・店舗展開・SNS発火のどれが効いたかは今後の検証ポイント</li>
+      <li><span class="date">2026-12</span>高水準を維持。Neokyoが先回りして特集・在庫判断に使える局面</li>
+    </ul>
+  </div>
+
+  <footer>
+    データ源：Google Trends（trendspyg経由、日次バッチ＋キャッシュで取得。公式API公開後は切替予定）／eBay Browse API（Sandbox接続確認済み、本番は免除申請後）／AniList API（認証不要）。
+    このページはMVP検証用のプロトタイプで、数値は取得時点のもの。
+  </footer>
+
+</div>
+
+<script>
+fetch("data/anilist_chiikawa.json")
+  .then(r => r.json())
+  .then(d => {
+    const m = d.data.Media;
+    document.getElementById("cover").src = m.coverImage.large;
+    document.getElementById("title").textContent = m.title.native;
+    document.getElementById("subtitle").textContent = m.title.romaji + " / " + m.title.english + "（AniList ID: " + m.id + "）";
+    document.getElementById("status").textContent = m.status === "RELEASING" ? "放送中" : m.status;
+    document.getElementById("pop").textContent = m.popularity.toLocaleString();
+    document.getElementById("score").textContent = m.averageScore;
+    document.getElementById("start").textContent = m.startDate.year + "-" + String(m.startDate.month).padStart(2, "0") + "-" + String(m.startDate.day).padStart(2, "0");
+    document.getElementById("next").textContent = m.nextAiringEpisode ? ("第" + m.nextAiringEpisode.episode + "話") : "未定";
+  })
+  .catch(() => { document.getElementById("title").textContent = "AniListデータの読み込みに失敗"; });
+
+fetch("data/ebay_chiikawa.json")
+  .then(r => r.json())
+  .then(d => {
+    document.getElementById("ebay-total").textContent = d.total + " 件";
+  })
+  .catch(() => {
+    document.getElementById("ebay-total").textContent = "未取得";
+  });
+</script>
+</body>
+</html>
