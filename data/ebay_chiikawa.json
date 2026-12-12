@@ -1,4 +1,432 @@
 {
-  "total": 0,
-  "items": []
+  "total": 82797,
+  "items": [
+    {
+      "itemId": "v1|236586152597|0",
+      "title": "error version Chiikawa Plush Doll Keychain Hachiware 4.5 inch",
+      "leafCategoryIds": [
+        "69528"
+      ],
+      "categories": [
+        {
+          "categoryId": "69528",
+          "categoryName": "Other Animation Merchandise"
+        },
+        {
+          "categoryId": "1",
+          "categoryName": "Collectibles"
+        },
+        {
+          "categoryId": "1344",
+          "categoryName": "Animation Merchandise"
+        },
+        {
+          "categoryId": "13658",
+          "categoryName": "Animation Art & Merchandise"
+        }
+      ],
+      "image": {
+        "imageUrl": "https://i.ebayimg.com/images/g/y~wAAeSwb39payHz/s-l225.jpg"
+      },
+      "price": {
+        "value": "17.99",
+        "currency": "USD"
+      },
+      "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C236586152597%7C0",
+      "seller": {
+        "username": "yuudachipoi",
+        "feedbackPercentage": "99.9",
+        "feedbackScore": 4622
+      },
+      "condition": "New",
+      "conditionId": "1000",
+      "thumbnailImages": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/y~wAAeSwb39payHz/s-l1200.jpg"
+        }
+      ],
+      "shippingOptions": [
+        {
+          "shippingCostType": "FIXED",
+          "shippingCost": {
+            "value": "0.00",
+            "currency": "USD"
+          },
+          "minEstimatedDeliveryDate": "2026-12-15T08:00:00.000Z",
+          "maxEstimatedDeliveryDate": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemWebUrl": "https://www.ebay.com/itm/236586152597?_skw=chiikawa&hash=item3715a23295:g:y~wAAeSwb39payHz",
+      "itemLocation": {
+        "postalCode": "113**",
+        "country": "US"
+      },
+      "additionalImages": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/LSUAAeSw4ttpayHz/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/vgwAAeSwXMRpayHz/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/Au0AAeSwnpdpayHz/s-l225.jpg"
+        }
+      ],
+      "adultOnly": false,
+      "legacyItemId": "236586152597",
+      "availableCoupons": false,
+      "itemOriginDate": "2026-01-17T05:45:43.000Z",
+      "itemCreationDate": "2026-01-17T05:45:43.000Z",
+      "topRatedBuyingExperience": true,
+      "priorityListing": false,
+      "listingMarketplaceId": "EBAY_US"
+    },
+    {
+      "itemId": "v1|168181282954|0",
+      "title": "Chiikawa Hippers Blind Box Mini Figure Attach Me Series Japan 1pc Random",
+      "leafCategoryIds": [
+        "69528"
+      ],
+      "categories": [
+        {
+          "categoryId": "69528",
+          "categoryName": "Other Animation Merchandise"
+        },
+        {
+          "categoryId": "1",
+          "categoryName": "Collectibles"
+        },
+        {
+          "categoryId": "1344",
+          "categoryName": "Animation Merchandise"
+        },
+        {
+          "categoryId": "13658",
+          "categoryName": "Animation Art & Merchandise"
+        }
+      ],
+      "image": {
+        "imageUrl": "https://i.ebayimg.com/images/g/q4sAAeSwat9pnKOw/s-l225.jpg"
+      },
+      "price": {
+        "value": "16.99",
+        "currency": "USD"
+      },
+      "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C168181282954%7C0",
+      "seller": {
+        "username": "image118",
+        "feedbackPercentage": "100.0",
+        "feedbackScore": 651
+      },
+      "condition": "New",
+      "conditionId": "1000",
+      "thumbnailImages": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/q4sAAeSwat9pnKOw/s-l1200.jpg"
+        }
+      ],
+      "shippingOptions": [
+        {
+          "shippingCostType": "CALCULATED"
+        }
+      ],
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemWebUrl": "https://www.ebay.com/itm/168181282954?_skw=chiikawa&hash=item272862b88a:g:q4sAAeSwat9pnKOw&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lvcfkRRYdGjJlw2gJDQqNY4mG7HfTpozUTXQ8olUGNWcJ7327VCUfqz8XhZWYrFf7sG2Nh6y3M0vpRUNeP9MBxzvAcRehfwqBq2OBsfuiZWDERKvw95z1nKhVvZ%2Fx8kggVFBF0JjWgZAdi4IGLTpklxHUXxwh3KXqQX4HeAe9Mh0fWo%2FUThva7k6qETZpO4tYbHWLrIZzG9Ci8Fs%2BuPSwqHKJOZEilOg5hGI%2FgC%2FdMmksBHwM1%2FAIDTIhRTv2yg%2BcEnZ2ykXbaqed%2FEBFWLOmPfA%2BDU6dEh8bG68w0RhuuIw%3D%3D",
+      "itemLocation": {
+        "postalCode": "917**",
+        "country": "US"
+      },
+      "additionalImages": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/Ut4AAeSwTVFpnKOz/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/pfkAAeSwOAhpnKOz/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/im4AAeSwoSBpnKOz/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/qA0AAeSwARVpnKOz/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/KJgAAeSwxi1pnKO0/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/A1QAAeSwFGlpnKO0/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/lZgAAeSwOvlpnKO0/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/ivcAAeSwsEhpnKO0/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/qyYAAeSwFrxpnKO0/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/m8wAAeSwJFVpnKO1/s-l225.jpg"
+        }
+      ],
+      "adultOnly": false,
+      "legacyItemId": "168181282954",
+      "availableCoupons": false,
+      "itemOriginDate": "2026-02-23T19:01:15.000Z",
+      "itemCreationDate": "2026-02-23T19:01:15.000Z",
+      "topRatedBuyingExperience": false,
+      "priorityListing": true,
+      "listingMarketplaceId": "EBAY_US"
+    },
+    {
+      "itemId": "v1|407409473383|0",
+      "title": "Chiikawa Figure Complete Set of 4! McDonald Happy Meal 2026 Japan",
+      "leafCategoryIds": [
+        "69528"
+      ],
+      "categories": [
+        {
+          "categoryId": "69528",
+          "categoryName": "Other Animation Merchandise"
+        },
+        {
+          "categoryId": "1",
+          "categoryName": "Collectibles"
+        },
+        {
+          "categoryId": "1344",
+          "categoryName": "Animation Merchandise"
+        },
+        {
+          "categoryId": "13658",
+          "categoryName": "Animation Art & Merchandise"
+        }
+      ],
+      "image": {
+        "imageUrl": "https://i.ebayimg.com/images/g/hhUAAeSwhDZrEitM/s-l225.jpg"
+      },
+      "price": {
+        "value": "32.00",
+        "currency": "USD"
+      },
+      "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C407409473383%7C0",
+      "seller": {
+        "username": "japanparty",
+        "feedbackPercentage": "100.0",
+        "feedbackScore": 53
+      },
+      "condition": "New",
+      "conditionId": "1000",
+      "thumbnailImages": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/hhUAAeSwhDZrEitM/s-l1200.jpg"
+        }
+      ],
+      "shippingOptions": [
+        {
+          "shippingCostType": "FIXED",
+          "shippingCost": {
+            "value": "0.00",
+            "currency": "USD"
+          },
+          "minEstimatedDeliveryDate": "2027-01-07T08:00:00.000Z",
+          "maxEstimatedDeliveryDate": "2027-01-13T08:00:00.000Z"
+        }
+      ],
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemWebUrl": "https://www.ebay.com/itm/407409473383?_skw=chiikawa&hash=item5edb7f3767:g:hhUAAeSwhDZrEitM&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nhtieA%2Fo6uI6kQVJ%2FSG0wPvkFWiV2DMZgVZ0R1MxqAEWCTWGVAHAqFAZhMtwxweKis9H%2FaAIEpLsJQr7wC8KAPZoYYuS%2FXt2IQXkCFKcBPdcM%2BzA3373ocj2CDMuoiyFU8GAxZEAJN7OpLxnTHJfoM9y9rbhtEL4NiHywp1JOLQUAMsxHYIC2cVL3XTsUhdhKrN4rARW5b0mqoqDb5I%2Bp2wZ%2BJWMGLE6yA6pS3aNgpifJUpdpFeSi2MxLqW7FSqDyYYkA9s6rYQdP0VGUrsP79WRgyxoiZZiRM4O1%2FKp05pg%3D%3D",
+      "itemLocation": {
+        "country": "JP"
+      },
+      "additionalImages": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/gp0AAeSwWM1rEitK/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/ig0AAeSw-HxrEitL/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/ddYAAeSwTqhrEitL/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/C3IAAeSw3p9rEitL/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/~zoAAeSwI7trEitL/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/LA4AAeSwvXhrEitK/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/ir8AAeSwqNtrEitM/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/eD8AAeSwD3drEitM/s-l225.jpg"
+        }
+      ],
+      "adultOnly": false,
+      "legacyItemId": "407409473383",
+      "availableCoupons": false,
+      "itemOriginDate": "2026-12-04T02:54:53.000Z",
+      "itemCreationDate": "2026-12-04T02:54:53.000Z",
+      "topRatedBuyingExperience": false,
+      "priorityListing": true,
+      "listingMarketplaceId": "EBAY_US"
+    },
+    {
+      "itemId": "v1|840209616046|0",
+      "title": "Chiikawa MLB TOKYO 2025 Dodgers chiikawa Mascot",
+      "leafCategoryIds": [
+        "261062"
+      ],
+      "categories": [
+        {
+          "categoryId": "261062",
+          "categoryName": "Plush Items"
+        },
+        {
+          "categoryId": "1",
+          "categoryName": "Collectibles"
+        },
+        {
+          "categoryId": "1344",
+          "categoryName": "Animation Merchandise"
+        },
+        {
+          "categoryId": "13658",
+          "categoryName": "Animation Art & Merchandise"
+        }
+      ],
+      "image": {
+        "imageUrl": "https://i.ebayimg.com/images/g/jmcAAeSwErFqqMwV/s-l225.jpg"
+      },
+      "price": {
+        "value": "28.00",
+        "currency": "USD"
+      },
+      "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C840209616046%7C0",
+      "seller": {
+        "username": "yinglama_0",
+        "feedbackPercentage": "99.3",
+        "feedbackScore": 207
+      },
+      "condition": "New",
+      "conditionId": "1000",
+      "thumbnailImages": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/jmcAAeSwErFqqMwV/s-l1600.jpg"
+        }
+      ],
+      "shippingOptions": [
+        {
+          "shippingCostType": "CALCULATED"
+        }
+      ],
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemWebUrl": "https://www.ebay.com/itm/840209616046?_skw=chiikawa&hash=itemc3a0654cae:g:jmcAAeSwErFqqMwV&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kB32%2FQE%2FlPMAtFq3ZN0P7JljgvjRYjzeaXtJw0d7BKfy5S8gcwSPTRzuzSAKYYUv%2BEiRUu8kGOLgutLMwGygy9Gb%2FLOHegpQNq5ecrXDAI97hjkv7ELzv%2FiEZFsUF2oQ2OZvQikxQPy0uuc4cfunp9Zvfgl%2Bn4m%2FisChuWiQDK%2FahPrKo9daX4ZQGvI4sl2XF1M6rSvBP9Lv2uSrJseButtgmk1LKmhfMPUm9%2FeSvcfBJX3VCujDNO6OVs8aw%2BJXpJgccHXnoU3kHdq4YbomsVvq%2FW6VMvpIsziQ3ENlLFrA%3D%3D",
+      "itemLocation": {
+        "postalCode": "917**",
+        "country": "US"
+      },
+      "additionalImages": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/BrsAAeSwn35qqMwW/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/3aUAAeSwpalqqMwW/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/SyUAAeSwy4NqqMwW/s-l225.jpg"
+        }
+      ],
+      "adultOnly": false,
+      "legacyItemId": "840209616046",
+      "availableCoupons": false,
+      "itemOriginDate": "2026-09-15T04:40:35.000Z",
+      "itemCreationDate": "2026-12-10T16:50:31.000Z",
+      "topRatedBuyingExperience": false,
+      "priorityListing": true,
+      "listingMarketplaceId": "EBAY_US"
+    },
+    {
+      "itemId": "v1|236249153427|0",
+      "title": "2024 new/Chiikawa rabbit usagi Plush Toy S Chiikawa Anime 300mm",
+      "leafCategoryIds": [
+        "69528"
+      ],
+      "categories": [
+        {
+          "categoryId": "69528",
+          "categoryName": "Other Animation Merchandise"
+        },
+        {
+          "categoryId": "1",
+          "categoryName": "Collectibles"
+        },
+        {
+          "categoryId": "1344",
+          "categoryName": "Animation Merchandise"
+        },
+        {
+          "categoryId": "13658",
+          "categoryName": "Animation Art & Merchandise"
+        }
+      ],
+      "image": {
+        "imageUrl": "https://i.ebayimg.com/images/g/6zQAAeSwEatokoml/s-l225.jpg"
+      },
+      "price": {
+        "value": "24.99",
+        "currency": "USD"
+      },
+      "itemHref": "https://api.ebay.com/buy/browse/v1/item/v1%7C236249153427%7C0",
+      "seller": {
+        "username": "yuudachipoi",
+        "feedbackPercentage": "99.9",
+        "feedbackScore": 4622
+      },
+      "condition": "New",
+      "conditionId": "1000",
+      "thumbnailImages": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/6zQAAeSwEatokoml/s-l960.jpg"
+        }
+      ],
+      "shippingOptions": [
+        {
+          "shippingCostType": "FIXED",
+          "shippingCost": {
+            "value": "0.00",
+            "currency": "USD"
+          },
+          "minEstimatedDeliveryDate": "2026-12-15T08:00:00.000Z",
+          "maxEstimatedDeliveryDate": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemWebUrl": "https://www.ebay.com/itm/236249153427?_skw=chiikawa&hash=item37018bff93:g:6zQAAeSwEatokoml",
+      "itemLocation": {
+        "postalCode": "113**",
+        "country": "US"
+      },
+      "adultOnly": false,
+      "legacyItemId": "236249153427",
+      "availableCoupons": false,
+      "itemOriginDate": "2025-08-05T22:46:24.000Z",
+      "itemCreationDate": "2025-08-05T22:46:24.000Z",
+      "topRatedBuyingExperience": true,
+      "priorityListing": false,
+      "listingMarketplaceId": "EBAY_US"
+    }
+  ]
 }

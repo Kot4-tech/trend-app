@@ -9,7 +9,7 @@ b = os.environ["EBAY_CERT_ID"]
 
 c = base64.b64encode(f"{a}:{b}".encode()).decode()
 d = requests.post(
-    "https://api.sandbox.ebay.com/identity/v1/oauth2/token",
+    "https://api.ebay.com/identity/v1/oauth2/token",
     headers={"Authorization": f"Basic {c}", "Content-Type": "application/x-www-form-urlencoded"},
     data={"grant_type": "client_credentials", "scope": "https://api.ebay.com/oauth/api_scope"},
 )
@@ -17,7 +17,7 @@ print("token status:", d.status_code)
 e = d.json()["access_token"]
 
 f = requests.get(
-    "https://api.sandbox.ebay.com/buy/browse/v1/item_summary/search",
+    "https://api.ebay.com/buy/browse/v1/item_summary/search",
     headers={"Authorization": f"Bearer {e}", "X-EBAY-C-MARKETPLACE-ID": "EBAY_US"},
     params={"q": "chiikawa", "limit": "5"},
 )
